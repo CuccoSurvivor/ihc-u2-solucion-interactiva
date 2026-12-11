@@ -1,0 +1,24 @@
+{
+  "voces_total": 180,
+  "voces_es": 18,
+  "speechRecognition": true,
+  "texto_en_campo_tras_dictar": "",
+  "estado_mostrado": "Escuchando… habla con normalidad. Toca de nuevo para terminar.",
+  "respuesta_tras_publicar": {
+    "campo": "",
+    "toast": "toast",
+    "posts": 1
+  },
+  "lectura_a_los_3_y_6_s": [
+    {
+      "estado": "Leyendo…",
+      "frase_resaltada": 1,
+      "hablando": true
+    },
+    {
+      "estado": "Leyendo…",
+      "frase_resaltada": 1,
+      "hablando": true
+    }
+  ]
+}

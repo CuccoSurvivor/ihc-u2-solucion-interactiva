@@ -1,0 +1,477 @@
+{
+  "tab_contenido": [
+    {
+      "tag": "BUTTON",
+      "id": "dDesk",
+      "cls": "",
+      "text": "Computador",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "dMob",
+      "cls": "",
+      "text": "Celular",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "P1 Inicio",
+      "label": "",
+      "href": "#inicio",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "P2 Curso",
+      "label": "",
+      "href": "#curso",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "P3 Contenido",
+      "label": "",
+      "href": "#contenido",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "P4 Panel Aa",
+      "label": "",
+      "href": "#panel",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "P5 Foro y dictado",
+      "label": "",
+      "href": "#foro",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "P6 Clase en vivo",
+      "label": "",
+      "href": "#clase",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "on",
+      "text": "Cursos",
+      "label": "",
+      "href": "#inicio",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "Calendario",
+      "label": "",
+      "href": "#inicio",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "Mensajes",
+      "label": "",
+      "href": "#inicio",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "aaBtn",
+      "cls": "aa",
+      "text": "Aa\nAccesibilidad",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "Mis cursos",
+      "label": "",
+      "href": "#inicio",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "IHC",
+      "label": "",
+      "href": "#curso",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BODY"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "dDesk",
+      "cls": "",
+      "text": "Computador",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "dMob",
+      "cls": "",
+      "text": "Celular",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "P1 Inicio",
+      "label": "",
+      "href": "#inicio",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "P2 Curso",
+      "label": "",
+      "href": "#curso",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "P3 Contenido",
+      "label": "",
+      "href": "#contenido",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "P4 Panel Aa",
+      "label": "",
+      "href": "#panel",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "P5 Foro y dictado",
+      "label": "",
+      "href": "#foro",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "P6 Clase en vivo",
+      "label": "",
+      "href": "#clase",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "on",
+      "text": "Cursos",
+      "label": "",
+      "href": "#inicio",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "Calendario",
+      "label": "",
+      "href": "#inicio",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "Mensajes",
+      "label": "",
+      "href": "#inicio",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "aaBtn",
+      "cls": "aa",
+      "text": "Aa\nAccesibilidad",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "Mis cursos",
+      "label": "",
+      "href": "#inicio",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "IHC",
+      "label": "",
+      "href": "#curso",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BODY"
+    }
+  ],
+  "tras_abrir_panel": {
+    "tag": "BUTTON",
+    "id": "darkSw",
+    "cls": "switch",
+    "text": "",
+    "label": "Modo oscuro",
+    "href": "",
+    "visible": true,
+    "outline": "solid 3px rgb(240, 165, 0)"
+  },
+  "tab_dentro_panel": [
+    {
+      "tag": "BUTTON",
+      "id": "fsUp",
+      "cls": "btn",
+      "text": "A+",
+      "label": "Agrandar letra",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "readBtn",
+      "cls": "btn primary",
+      "text": "▶ Escuchar",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "cls": "",
+      "text": "0,75x",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "cls": "",
+      "text": "1x",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "cls": "",
+      "text": "1,25x",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "cls": "",
+      "text": "1,5x",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "cls": "",
+      "text": "2x",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "resetBtn",
+      "cls": "linkbtn",
+      "text": "Restablecer",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "Mis cursos",
+      "label": "",
+      "href": "#inicio",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "IHC",
+      "label": "",
+      "href": "#curso",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BODY"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "dDesk",
+      "cls": "",
+      "text": "Computador",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    }
+  ],
+  "tras_escuchar": {
+    "tag": "BODY"
+  },
+  "tabs_tras_escuchar": [
+    {
+      "tag": "BUTTON",
+      "id": "pToggle",
+      "cls": "round",
+      "text": "❚❚",
+      "label": "Pausar",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "pSpeed",
+      "cls": "ghost",
+      "text": "1x",
+      "label": "Cambiar velocidad",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "id": "pStop",
+      "cls": "ghost",
+      "text": "Detener",
+      "label": "",
+      "href": "",
+      "visible": true,
+      "outline": "solid 3px rgb(240, 165, 0)"
+    },
+    {
+      "tag": "BODY"
+    }
+  ],
+  "tras_escape": {
+    "tag": "BODY"
+  },
+  "panel_abierto_tras_escape": false,
+  "tab_despues_de_restablecer": {
+    "tag": "A",
+    "id": "",
+    "cls": "",
+    "text": "Mis cursos",
+    "label": "",
+    "href": "#inicio",
+    "visible": true,
+    "outline": "solid 3px rgb(240, 165, 0)"
+  },
+  "foco_tras_navegar": {
+    "tag": "BODY"
+  },
+  "titulo_documento": "Prototipo · Panel de accesibilidad para Blackboard",
+  "zoom": {
+    "transform_tras_zoom": "translate(-610px, -253.75px) scale(2.25)",
+    "transform_tras_flechas": "translate(-610px, -253.75px) scale(2.25)",
+    "stagebox_enfocable_por_defecto": false,
+    "badge": "225 % · solo cambia tu vista"
+  }
+}

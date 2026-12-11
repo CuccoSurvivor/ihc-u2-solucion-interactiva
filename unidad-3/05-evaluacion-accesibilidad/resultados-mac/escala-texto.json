@@ -1,0 +1,10 @@
+{
+  "scale": "1.5",
+  "cuerpo": "22.5px",
+  "panel": "15px",
+  "panel_sub": "12px",
+  "velocidades": "13px",
+  "menu": "14px",
+  "etiqueta_nivel": "Muy grande",
+  "fsUp_deshabilitado": true
+}

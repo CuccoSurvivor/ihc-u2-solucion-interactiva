@@ -1,0 +1,24 @@
+{
+  "voces_total": 0,
+  "voces_es": 0,
+  "speechRecognition": true,
+  "texto_en_campo_tras_dictar": "Profesora, quería consultar si el prototipo puede ser de media fidelidad y navegable, o si tiene que ser en papel.",
+  "estado_mostrado": "Listo. Revisa el texto antes de publicar; puedes corregirlo con el teclado.",
+  "respuesta_tras_publicar": {
+    "campo": "Profesora, quería consultar si el protot",
+    "toast": "toast",
+    "posts": 1
+  },
+  "lectura_a_los_3_y_6_s": [
+    {
+      "estado": "Leyendo…",
+      "frase_resaltada": 1,
+      "hablando": false
+    },
+    {
+      "estado": "Leyendo…",
+      "frase_resaltada": 1,
+      "hablando": false
+    }
+  ]
+}

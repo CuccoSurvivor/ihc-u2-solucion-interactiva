@@ -1,0 +1,220 @@
+{
+  "contenido": [
+    {
+      "id": "aaBtn",
+      "cls": "aa",
+      "text": "Aa",
+      "w": 47,
+      "h": 33
+    },
+    {
+      "id": "",
+      "cls": "",
+      "text": "Mis cursos",
+      "w": 62,
+      "h": 15
+    },
+    {
+      "id": "",
+      "cls": "",
+      "text": "IHC",
+      "w": 21,
+      "h": 15
+    },
+    {
+      "id": "pToggle",
+      "cls": "round",
+      "text": "Pausar",
+      "w": 38,
+      "h": 38
+    },
+    {
+      "id": "pSpeed",
+      "cls": "ghost",
+      "text": "Cambiar velocidad",
+      "w": 35,
+      "h": 30
+    },
+    {
+      "id": "pStop",
+      "cls": "ghost",
+      "text": "Detener",
+      "w": 70,
+      "h": 30
+    }
+  ],
+  "panel": [
+    {
+      "id": "aaBtn",
+      "cls": "aa",
+      "text": "Aa",
+      "w": 47,
+      "h": 33
+    },
+    {
+      "id": "closePanel",
+      "cls": "x",
+      "text": "Cerrar panel",
+      "w": 25,
+      "h": 24
+    },
+    {
+      "id": "darkSw",
+      "cls": "switch",
+      "text": "Modo oscuro",
+      "w": 50,
+      "h": 28
+    },
+    {
+      "id": "fsDown",
+      "cls": "btn",
+      "text": "Achicar letra",
+      "w": 44,
+      "h": 34
+    },
+    {
+      "id": "fsUp",
+      "cls": "btn",
+      "text": "Agrandar letra",
+      "w": 44,
+      "h": 34
+    },
+    {
+      "id": "readBtn",
+      "cls": "btn primary",
+      "text": "▶ Escuchar",
+      "w": 106,
+      "h": 34
+    },
+    {
+      "id": "",
+      "cls": "",
+      "text": "0,75x",
+      "w": 53,
+      "h": 26
+    },
+    {
+      "id": "",
+      "cls": "",
+      "text": "1x",
+      "w": 34,
+      "h": 26
+    },
+    {
+      "id": "",
+      "cls": "",
+      "text": "1,25x",
+      "w": 52,
+      "h": 26
+    },
+    {
+      "id": "",
+      "cls": "",
+      "text": "1,5x",
+      "w": 44,
+      "h": 26
+    },
+    {
+      "id": "",
+      "cls": "",
+      "text": "2x",
+      "w": 35,
+      "h": 26
+    },
+    {
+      "id": "resetBtn",
+      "cls": "linkbtn",
+      "text": "Restablecer",
+      "w": 79,
+      "h": 17
+    },
+    {
+      "id": "",
+      "cls": "",
+      "text": "Mis cursos",
+      "w": 62,
+      "h": 15
+    },
+    {
+      "id": "",
+      "cls": "",
+      "text": "IHC",
+      "w": 21,
+      "h": 15
+    }
+  ],
+  "foro": [
+    {
+      "id": "aaBtn",
+      "cls": "aa",
+      "text": "Aa",
+      "w": 47,
+      "h": 33
+    },
+    {
+      "id": "",
+      "cls": "",
+      "text": "Mis cursos",
+      "w": 62,
+      "h": 15
+    },
+    {
+      "id": "",
+      "cls": "",
+      "text": "IHC",
+      "w": 21,
+      "h": 15
+    },
+    {
+      "id": "reply",
+      "cls": "",
+      "text": "",
+      "w": 338,
+      "h": 150
+    },
+    {
+      "id": "mic",
+      "cls": "mic",
+      "text": "Dictar por voz",
+      "w": 40,
+      "h": 40
+    },
+    {
+      "id": "",
+      "cls": "btn primary",
+      "text": "Publicar",
+      "w": 83,
+      "h": 34
+    }
+  ],
+  "clase": [
+    {
+      "id": "aaBtn",
+      "cls": "aa",
+      "text": "Aa",
+      "w": 47,
+      "h": 33
+    },
+    {
+      "id": "zOut",
+      "cls": "",
+      "text": "Alejar",
+      "w": 35,
+      "h": 35
+    },
+    {
+      "id": "zReset",
+      "cls": "",
+      "text": "Ajustar a pantalla",
+      "w": 137,
+      "h": 35
+    },
+    {
+      "id": "zIn",
+      "cls": "",
+      "text": "Acercar",
+      "w": 35,
+      "h": 35
+    }
+  ]
+}
