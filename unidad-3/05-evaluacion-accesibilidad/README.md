@@ -19,7 +19,7 @@ El detalle completo está en [hallazgos-accesibilidad.csv](hallazgos-accesibilid
 
 | ID | Técnica | Criterio WCAG | Hallazgo | Severidad |
 | --- | --- | --- | --- | --- |
-| AC-01 | T1 | 2.4.3 | Al activar «Escuchar» con teclado, el foco se pierde | 3 |
+| AC-01 | T1 | 2.4.3 | Al activar "Escuchar" con teclado, el foco se pierde | 3 |
 | AC-02 | T1 | 2.1.1, 2.5.7 | La diapositiva ampliada solo se desplaza arrastrando | 3 |
 | AC-03 | T1 | 2.4.2, 2.4.3 | Al cambiar de pantalla, el foco queda en el cuerpo y el título no cambia | 2 |
 | AC-04 | T1 | 2.4.3 | Esc cierra el panel pero el foco no vuelve a Aa | 2 |
