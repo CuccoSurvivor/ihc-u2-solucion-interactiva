@@ -20,17 +20,17 @@ Los scripts que generaron la evidencia están en [`../05-evaluacion-accesibilida
 
 | ID | Heurística | Hallazgo | Severidad |
 | --- | --- | --- | --- |
-| HE-01 | H1, H9 | Sin voz en español, «Escuchar» muestra «Leyendo…» pero no suena nada ni hay aviso | 3 |
-| HE-02 | H9, H1 | Si el micrófono falla, se escribe un texto de ejemplo y aparece «Listo» | 3 |
-| HE-03 | H6, H2 | En el celular el botón muestra solo «Aa», sin la palabra «Accesibilidad» | 2 |
+| HE-01 | H1, H9 | Sin voz en español, «Escuchar» muestra "Leyendo…" pero no suena nada ni hay aviso | 3 |
+| HE-02 | H9, H1 | Si el micrófono falla, se escribe un texto de ejemplo y aparece "Listo" | 3 |
+| HE-03 | H6, H2 | En el celular el botón muestra solo «Aa», sin la palabra "Accesibilidad" | 2 |
 | HE-04 | H10 | El panel no indica dónde están el dictado ni el zoom | 2 |
 | HE-05 | H7 | La lectura siempre parte desde el título; no se puede elegir párrafo ni saltar frases | 2 |
-| HE-06 | H1 | «Publicar» en el foro no responde | 2 |
+| HE-06 | H1 | "Publicar" en el foro no responde | 2 |
 | HE-07 | H4 | El prototipo no aplica decisiones del apartado 7 de la Unidad 2 (modo oscuro, texto de estado, subrayado) | 2 |
-| HE-08 | H3, H5 | «Restablecer» borra todo sin confirmar ni permitir deshacer | 2 |
-| HE-09 | H1, H4 | El aviso «Guardado en tu cuenta» está fijo y no confirma ningún cambio | 1 |
+| HE-08 | H3, H5 | "Restablecer" borra todo sin confirmar ni permitir deshacer | 2 |
+| HE-09 | H1, H4 | El aviso "Guardado en tu cuenta" está fijo y no confirma ningún cambio | 1 |
 | HE-10 | H8 | En el celular la pista sobre el botón Aa se parte en tres columnas | 1 |
-| HE-11 | H2 | «Calendario», «Mensajes» y otros cursos vuelven a Inicio sin aviso | 1 |
+| HE-11 | H2 | "Calendario", "Mensajes" y otros cursos vuelven a Inicio sin aviso | 1 |
 
 Total: 2 de severidad 3, 6 de severidad 2 y 3 de severidad 1.
 
