@@ -40,5 +40,5 @@ HE-01 y HE-02 aparecen cuando el navegador no tiene voz en español o no puede u
 
 ## Referencias
 
-- Nielsen, J. (1994a, 24 de abril). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
-- Nielsen, J. (1994b, 1 de noviembre). *Severity ratings for usability problems*. Nielsen Norman Group. https://www.nngroup.com/papers/heuristic/severityrating.html
+- Nielsen, J. (1994, 24 de abril). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+- Nielsen, J. (1994, 1 de noviembre). *Severity ratings for usability problems*. Nielsen Norman Group. https://www.nngroup.com/papers/heuristic/severityrating.html
